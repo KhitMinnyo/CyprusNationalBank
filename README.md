@@ -36,7 +36,8 @@ Write a custom script that:
 1. **Initialize the Database:**  
    Creates `cyprus_national_bank.db` and populates it with 21 customer accounts (including 10 high-value Deus Group accounts).
    ```bash
-   python database.py
+   pip3 install -r requirements.txt
+   #if you use Kali, use virtual environment
    ```
 
 2. **Run the Bank Application:**  
